@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Food Order</string>
+    <string name="order_title">报餐</string>
+    <string name="admin_title">管理</string>
+    <string name="window_title">窗口</string>
+    <string name="statistics_title">统计</string>
+    
+    <!-- Order Screen -->
+    <string name="portions">份数</string>
+    <string name="pickup_time">取餐时间</string>
+    <string name="remark">备注</string>
+    <string name="submit_order">提交报餐</string>
+    <string name="order_success">报餐成功</string>
+    <string name="please_input_remark">请输入备注信息（选填）</string>
+    
+    <!-- Admin Screen -->
+    <string name="pending_orders">待处理</string>
+    <string name="completed_orders">已完成</string>
+    <string name="verify_code">验证码</string>
+    <string name="confirm_order">确认</string>
+    <string name="complete_order">完成</string>
+    <string name="no_orders">暂无报餐记录</string>
+    
+    <!-- Window Screen -->
+    <string name="window_name">窗口名称</string>
+    <string name="window_description">窗口描述</string>
+    <string name="add_window">添加窗口</string>
+    <string name="edit_window">编辑窗口</string>
+    <string name="delete_window">删除窗口</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    
+    <!-- Statistics Screen -->
+    <string name="today_orders">今日报餐</string>
+    <string name="total_portions">总份数</string>
+    <string name="order_count">报餐次数</string>
+</resources>
